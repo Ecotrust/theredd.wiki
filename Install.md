@@ -4,7 +4,8 @@
 
 ### Make sure you have codekit installed. #### [Codekit](http://incident57.com/codekit/)
 
-  **Note:** Other SASS compilers will work as well. Use whatever SASS compiler you feel comfortable using. 
+  **Note:** Other SASS compilers will work as well. Use whatever SASS compiler you feel comfortable using.   
+  
   **Note:** There are plans to use a terminal task manager for compiling as opposed to compiling software. This will allow for ease of distribution and contribution.   
 
 ### Set up SASS compiler
