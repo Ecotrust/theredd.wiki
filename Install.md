@@ -26,7 +26,8 @@
 - Styles are mobile first, meaning that the styles are created using the smallest view width first
 - Media queries use `em` to allow for greater flexibility as there will be many different devices viewing site  
 - `em` is based on device implementation which is generally 16px. Meaning `1em` = `16px` and `.5em` = `8px` etc...  
-
+  
+____
 
 	_20_32h.scss    // styles for browser windows greater than 20em (~320px)
 	_26.scss 		// width greater than 26em (~416px)
