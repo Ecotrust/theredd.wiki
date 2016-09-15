@@ -2,11 +2,14 @@
 
     git clone https://github.com/Ecotrust/theredd.git
 
-### Make sure you have codekit installed. #### [Codekit](http://incident57.com/codekit/)
+### Make sure you have codekit installed.  
 
-  **Note:** Other SASS compilers will work as well. Use whatever SASS compiler you feel comfortable using.   
-  
-  **Note:** There are plans to use a terminal task manager for compiling as opposed to compiling software. This will allow for ease of distribution and contribution.   
+[Codekit](http://incident57.com/codekit/)
+
+**Note:** Other SASS compilers will work as well. Use whatever SASS compiler you feel comfortable using.   
+
+**Note:** There are plans to use a terminal task manager for compiling as opposed to compiling software. This will allow for ease of distribution and contribution.   
+
 
 ### Set up SASS compiler
 
@@ -15,13 +18,14 @@
 - Edit any file in /scss directory
 - Compiled output is in /css/style.css
 
-### SASS 
-reddonsalmon.com uses SASS and compiles to CSS  
-The /scss directory contains module SASS files  
-Any file beginning with an `_` is a module  
-Styles are mobile first, meaning that the styles are created using the smallest view width first
-Media queries use `em` to allow for greater flexibility as there will be many different devices viewing site  
-`em` is based on device implementation which is generally 16px. Meaning `1em` = `16px` and `.5em` = `8px` etc...  
+### SASS  
+
+- reddonsalmon.com uses SASS and compiles to CSS  
+- The /scss directory contains module SASS files  
+- Any file beginning with an `_` is a module  
+- Styles are mobile first, meaning that the styles are created using the smallest view width first
+- Media queries use `em` to allow for greater flexibility as there will be many different devices viewing site  
+- `em` is based on device implementation which is generally 16px. Meaning `1em` = `16px` and `.5em` = `8px` etc...  
 
 
 	_20_32h.scss    // styles for browser windows greater than 20em (~320px)
@@ -38,5 +42,6 @@ Media queries use `em` to allow for greater flexibility as there will be many di
 	style.scss  	// imports all modules into one file
 
 
-### Fonts  
-Site fonts use cloud.typography.com and are found in the `499108` folder. 
+### Fonts   
+
+- Site fonts use cloud.typography.com and are found in the `499108` folder. 
