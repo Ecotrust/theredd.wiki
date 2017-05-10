@@ -1,6 +1,4 @@
-#Publish Changes  
-_____  
 
-##Prepare and publish  
+### Prepare and publish  
     git commit -m ''
     git push origin gh-pages
